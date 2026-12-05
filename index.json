@@ -1,27 +1,29 @@
 {
-  "version": "v1",
-  "blocklist": [],
-  "data": [
-    {
-      "schema_version": "1.0.0",
-      "id": "bc_tools",
-      "name": "BC Tools",
-      "tagline": "bc tools update test",
-      "version": "1.0.1",
-      "type": "add-on",
-      "maintainer": "Bryan Cavett",
-      "license": [
-        "SPDX:GPL-2.0-or-later"
-      ],
-      "blender_version_min": "4.2.0",
-      "tags": [
-        "Mesh",
-        "Modeling",
-        "3D View"
-      ],
-      "archive_url": "./bc_tools-1.0.1.zip",
-      "archive_size": 39568,
-      "archive_hash": "sha256:307b05c3d43b306936e3384e3b4e5835b6b3b501907e4774657e9f56b49bbcc1"
-    }
-  ]
+    "version":  "v1",
+    "blocklist":  [
+
+                  ],
+    "data":  [
+                 {
+                     "schema_version":  "1.0.0",
+                     "id":  "bc_tools",
+                     "name":  "BC Tools",
+                     "tagline":  "bc tools",
+                     "version":  "1.0.2",
+                     "type":  "add-on",
+                     "maintainer":  "Bryan Cavett",
+                     "license":  [
+                                     "SPDX:GPL-2.0-or-later"
+                                 ],
+                     "blender_version_min":  "4.2.0",
+                     "tags":  [
+                                  "Mesh",
+                                  "Modeling",
+                                  "3D View"
+                              ],
+                     "archive_url":  "./bc_tools-1.0.2.zip",
+                     "archive_size":  41256,
+                     "archive_hash":  "sha256:5763157113bd82b845a8b0fbf83477aa6ed8bb5eb292ee82da56c06ea18e385d"
+                 }
+             ]
 }
