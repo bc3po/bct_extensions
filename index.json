@@ -6,8 +6,8 @@
       "schema_version": "1.0.0",
       "id": "bc_tools",
       "name": "BC Tools",
-      "tagline": "bc tools",
-      "version": "1.0.0",
+      "tagline": "bc tools update test",
+      "version": "1.0.1",
       "type": "add-on",
       "maintainer": "Bryan Cavett",
       "license": [
@@ -19,9 +19,9 @@
         "Modeling",
         "3D View"
       ],
-      "archive_url": "./bc_tools-1.0.0.zip",
-      "archive_size": 39557,
-      "archive_hash": "sha256:fc2806fb9902cae2923c94dfd8c63c44163ebd832907dee887cf403ca9834427"
+      "archive_url": "./bc_tools-1.0.1.zip",
+      "archive_size": 39568,
+      "archive_hash": "sha256:307b05c3d43b306936e3384e3b4e5835b6b3b501907e4774657e9f56b49bbcc1"
     }
   ]
 }
